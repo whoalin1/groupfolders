@@ -9,6 +9,7 @@ declare(strict_types=1);
 
 namespace OCA\GroupFolders\Tests\Trash;
 
+use OC\Files\Node\NonExistingFile;
 use OC\Files\SetupManager;
 use OC\Group\Database;
 use OCA\Files_Trashbin\Expiration;
